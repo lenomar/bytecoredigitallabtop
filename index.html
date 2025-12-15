@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazing Numbers - Native Digital Games Experts</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        /* ----------------------- */
+        /* Base Styles */
+        /* ----------------------- */
+        :root {
+            --primary-color: #007bff; /* Blue */
+            --secondary-color: #28a745; /* Green */
+            --dark-color: #343a40;
+            --light-bg: #f8f9fa;
+            --font-family: 'Lato', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-family);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: var(--dark-color);
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        /* ----------------------- */
+        /* Header/Hero */
+        /* ----------------------- */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #0056b3);
+            color: #ffffff;
+            padding: 80px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            font-weight: 900;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: #ffffff;
+            padding: 10px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            transition: background 0.3s ease;
+            font-weight: 700;
+        }
+
+        .cta-button:hover {
+            background: #218838;
+        }
+
+        /* ----------------------- */
+        /* Features Section */
+        /* ----------------------- */
+        #features {
+            padding: 40px 0;
+            text-align: center;
+            background-color: var(--light-bg);
+        }
+
+        #features h2 {
+            font-size: 2.5em;
+            color: var(--primary-color);
+            margin-bottom: 40px;
+            font-weight: 700;
+        }
+
+        .feature-grid {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .feature-item {
+            flex: 1;
+            min-width: 250px;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-item h3 {
+            color: var(--dark-color);
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .feature-item i {
+            font-size: 2em;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* ----------------------- */
+        /* About Section */
+        /* ----------------------- */
+        #about {
+            padding: 40px 0;
+        }
+
+        #about h2 {
+            text-align: center;
+            font-size: 2.5em;
+            color: var(--dark-color);
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .about-text {
+            flex: 2;
+        }
+
+        .about-image {
+            flex: 1;
+            max-width: 300px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* ----------------------- */
+        /* Footer */
+        /* ----------------------- */
+        footer {
+            background: var(--dark-color);
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 0.9em;
+        }
+
+        /* ----------------------- */
+        /* Media Queries (Responsive Design) */
+        /* ----------------------- */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5em;
+            }
+            .feature-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+            .about-content {
+                flex-direction: column;
+            }
+            .about-image {
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Amazing Numbers</h1>
+            <p>A LeiYang Team | Native Digital Games Experts</p>
+            <a href="#products" class="cta-button">Explore Our Games</a>
+        </div>
+    </header>
+
+    <section id="features">
+        <div class="container">
+            <h2>Our Core Strengths</h2>
+            <div class="feature-grid">
+                
+                <div class="feature-item">
+                    <i class="fas fa-microchip"></i>
+                    <h3>Native Technology Driven</h3>
+                    <p>Dedicated to native Java/Kotlin development for maximum game performance and minimal resource consumption.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fab fa-google-play"></i>
+                    <h3>Google Play Focus</h3>
+                    <p>Deeply optimized for the Android platform, ensuring first-class compatibility and user experience across devices.</p>
+                </div>
+                
+                <div class="feature-item">
+                    <i class="fas fa-calculator"></i>
+                    <h3>Specialized Digital Genre</h3>
+                    <p>Focused on digital logic and puzzle-solving games, offering innovative and engaging mental challenges.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Amazing Numbers</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Amazing Numbers is the elite team under LeiYang Company specializing in mobile digital game development. We believe that the best user experience stems from the most solid technical foundation. Therefore, we choose the native development path, committed to bringing performance-superior, beautifully designed, and challenging digital puzzle games to global Google Play users.</p>
+                    <p>Our mission is to create pure joy that transcends language and cultural barriers through the infinite combinations and logic of numbers. From game concept design to final release, every step strives for perfection to ensure our products become permanent favorites on users' mobile devices.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/300x200?text=Amazing+Numbers+Logo" alt="Amazing Numbers Logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" style="text-align: center; padding: 40px 0; background-color: var(--light-bg);">
+        <div class="container">
+            <h2>Our Game Titles</h2>
+            <p style="font-size: 1.1em; color: #6c757d;">We are actively developing more great titles. Please follow our updates on Google Play!</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Amazing Numbers (LeiYang Company). All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
